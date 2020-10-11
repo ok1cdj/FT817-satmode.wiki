@@ -26,6 +26,7 @@ Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-d
 
 ## Usage
 Short press of button will start, stop tracking
+
 Long press of button will start inverted tuning
 
 
