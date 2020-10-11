@@ -10,7 +10,7 @@ Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-d
 
 
 ## SW Compilation and Upload
-1. Download FT-817.zip from Github
+1. Download FT-817.zip from Github: https://github.com/ok1cdj/FT817-satmode/raw/master/FT817.zip
 2. Open Arduino IDE
 3. Go to menu Sketch -> Include library -> Add ZIP library
 4. Download https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/FT817-SAT.ino
