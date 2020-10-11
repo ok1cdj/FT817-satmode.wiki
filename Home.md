@@ -1,4 +1,5 @@
 # KIT building instructions
+Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-dual-tune-i393/
 ## HW
 1. Solder pin headers to Arduino NANO
 2. Solder Arduino to main PCB
@@ -25,7 +26,7 @@
 
 ## Usage
 Short press of button will start, stop tracking
-Long press of button will start inverted tunig
+Long press of button will start inverted tuning
 
 
 
