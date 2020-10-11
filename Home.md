@@ -1,0 +1,32 @@
+# KIT building instructions
+## HW
+1. Solder pin headers to Arduino NANO
+2. Solder Arduino to main PCB
+3. Solder TACT switch
+4. Solder RJ45 connector to main PCB
+
+## How to make cable 
+
+
+## SW Compilation and Upload
+1. Download FT-817.zip from Github
+2. Open Arduino IDE
+3. Go to menu Sketch -> Include library -> Add ZIP library
+4. Download https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/FT817-SAT.ino
+5. Open FT817-SAT.ino
+6. Select board in menu Tools -> Board -> Arduino Nano
+7. Now compile and upload sketch
+
+## Testing 
+1. Set CAT speed in FT817 to 9600 
+2. Connect master radio and slave radio  
+3. Open serial monitor in Arduino IDE and select speed 9600
+4. You will see frequency of master and slave radio in serial monitor
+
+## Usage
+Short press of button will start, stop tracking
+Long press of button will start inverted tunig
+
+
+
+
