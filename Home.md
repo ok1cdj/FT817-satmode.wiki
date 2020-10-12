@@ -46,6 +46,10 @@ MINI DIN  to  RJ45
   `RX D     ->    6` 
 
 
+You can use heat shrink tube to protect cable and mark master and slave radio. 
+
+ 
+![cable](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/cable.jpg)
 
 
 ## SW Compilation and Upload
