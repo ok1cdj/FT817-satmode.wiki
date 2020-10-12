@@ -7,6 +7,11 @@ Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-d
 4. Solder RJ45 connector to main PCB
 
 ## How to make cable 
+![ACC](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/FT817-ACC.png)
+**MASTER Radio:**
+
+**SLAVE RADIO:**
+
 
 
 ## SW Compilation and Upload
