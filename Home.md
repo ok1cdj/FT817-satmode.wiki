@@ -8,9 +8,13 @@ Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-d
 5. Solder Arduino to main PCB
 
 Schematic:
+
+
 ![SCH](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/schematic.png)
 
 PCB:
+
+
 ![PCB](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/pcb.png)
 
 
