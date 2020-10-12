@@ -23,7 +23,28 @@ PCB:
 
 **MASTER Radio:**
 
+MINI DIN  to  RJ45
+
+ `+13.8V   ->     1`
+
+  `GND     ->     2`
+
+  `TX D     ->    3`
+
+  `RX D     ->    4` 
+
+
+
 **SLAVE RADIO:**
+
+MINI DIN  to  RJ45
+
+  `GND     ->     7`
+
+  `TX D     ->    5`
+
+  `RX D     ->    6` 
+
 
 
 
