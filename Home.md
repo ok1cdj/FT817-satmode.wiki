@@ -2,9 +2,17 @@
 Kit from hamshop.cz - https://www.hamshop.cz/radio-accessories-c25/ft817-ft818-dual-tune-i393/
 ## HW
 1. Solder pin headers to Arduino NANO
-2. Solder Arduino to main PCB
+2. Solder buzzer from bottom side
 3. Solder TACT switch
 4. Solder RJ45 connector to main PCB
+5. Solder Arduino to main PCB
+
+Schematic:
+![SCH](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/schematic.png)
+
+PCB:
+![PCB](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/pcb.png)
+
 
 ## How to make cable 
 ![ACC](https://raw.githubusercontent.com/ok1cdj/FT817-satmode/master/FT817-ACC.png)
